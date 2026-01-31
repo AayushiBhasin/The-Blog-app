@@ -1,0 +1,64 @@
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(252, 250, 248, 0.9);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #e8e4e0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 4.5rem;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2d2a26;
+  text-decoration: none;
+}
+
+.logo span { color: #e07a5f; }
+
+.desktopNav { display: none; gap: 2.5rem; }
+@media (min-width: 768px) { .desktopNav { display: flex; } }
+
+.navLink {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #6b6560;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.navLink:hover { color: #e07a5f; }
+
+.menuBtn {
+  display: block;
+  background: none;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+@media (min-width: 768px) { .menuBtn { display: none; } }
+
+.mobileNav {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #e8e4e0;
+}
+
+.mobileLink {
+  padding: 0.75rem 0;
+  font-size: 0.875rem;
+  color: #6b6560;
+  text-decoration: none;
+}

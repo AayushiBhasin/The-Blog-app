@@ -1,0 +1,12 @@
+
+.footer { background: #f5f3f0; border-top: 1px solid #e8e4e0; }
+.container { max-width: 1200px; margin: 0 auto; padding: 3rem 1.5rem; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; }
+@media (min-width: 768px) { .container { flex-direction: row; justify-content: space-between; } }
+.logo { font-family: 'Playfair Display', serif; font-size: 1.25rem; font-weight: 700; color: #2d2a26; text-decoration: none; }
+.logo span { color: #e07a5f; }
+.copyright { font-size: 0.875rem; color: #6b6560; margin-top: 0.5rem; }
+.links { display: flex; gap: 1.5rem; }
+.links a { font-size: 0.875rem; color: #6b6560; text-decoration: none; }
+.social { display: flex; gap: 1rem; }
+.social a { width: 2.5rem; height: 2.5rem; background: #e8e4e0; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none; }
+
